@@ -1,0 +1,11 @@
+name: Предложение · Suggestion
+description: Что помогло бы вам в работе с фотографиями? What would help you work with your photos?
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Что вы хотите сделать в PictureDock? What would you like to do in PictureDock?
+      description: Опишите задачу и предложите решение. Describe your workflow and the change you have in mind.
+    validations:
+      required: true

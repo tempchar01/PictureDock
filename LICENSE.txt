@@ -1,0 +1,57 @@
+PictureDock 1.1.0
+Copyright © 2026 Maksim Pershikov. All rights reserved.
+Created by Maksim Pershikov
+tempchar1@outlook.com
+
+РУССКИЙ
+
+1. Разрешение на использование
+
+PictureDock — бесплатное проприетарное приложение с закрытым исходным кодом. Автор разрешает физическим лицам и организациям бесплатно устанавливать и использовать официальные экземпляры программы в личных и профессиональных целях, в том числе для оплачиваемой работы. Разрешено делать резервные копии для собственного использования. Добровольная поддержка автора не является платой за лицензию.
+
+2. Права и ограничения
+
+Права на PictureDock, его название, логотип, интерфейс и документацию сохраняются за соответствующими правообладателями. Без письменного разрешения автора нельзя распространять, перепродавать, сдавать в аренду, сублицензировать или выпускать изменённые копии проприетарной части. Ссылками на официальную страницу можно делиться свободно. Эта лицензия не предоставляет права на исходный код PictureDock. Вы сохраняете права на свои файлы и результаты работы.
+
+3. Сторонние компоненты
+
+Настоящие условия не ограничивают права, предоставленные законом или лицензиями сторонних компонентов. В частности, разрешено изменять программу для собственных нужд и выполнять обратную разработку для отладки таких изменений в объёме, предусмотренном LGPL. Можно заменять библиотеки LGPL совместимыми версиями. Для стороннего кода, шрифтов и фотографий действуют их собственные условия.
+
+4. Microsoft WebView2
+
+Для работы используется Microsoft Edge WebView2. Среда WebView2 устанавливается отдельно на условиях Microsoft. WebView2 включает Microsoft Defender SmartScreen. Эта функция собирает и отправляет сведения пользователя в Microsoft в соответствии с документами, указанными ниже. WebView2 может получать обновления и отправлять диагностические данные в Microsoft.
+
+5. Ответственность
+
+Программа предоставляется «как есть». В пределах, допускаемых законом, автор исключает гарантии и ответственность за косвенные убытки и потерю данных. Обязательные права потребителей сохраняются. Перед пакетным изменением ценных файлов сделайте резервную копию.
+
+ENGLISH
+
+1. Permission to use
+
+PictureDock is free, proprietary, closed-source software. Individuals and organizations may install and use official copies at no charge for personal and professional purposes, including paid work. You may make backup copies for your own use. Donations are optional and do not purchase a license.
+
+2. Rights and restrictions
+
+The respective owners retain their rights in PictureDock, its name, logo, interface and documentation. You need the author's written permission to redistribute, resell, rent, sublicense or release modified copies of the proprietary portion. You may freely share links to the official project page. This license grants no access rights to PictureDock source code. You retain your rights in your files and output.
+
+3. Third-party components
+
+These terms do not limit any rights under applicable law or third-party licenses. In particular, modification of the program for your own use and reverse engineering for debugging such modifications are permitted to the extent provided by the LGPL. You may replace LGPL libraries with compatible versions. Third-party software, fonts and photographs retain their own terms.
+
+4. Microsoft WebView2
+
+PictureDock uses Microsoft Edge WebView2. The runtime is installed separately under Microsoft’s terms. WebView2 includes Microsoft Defender SmartScreen. This feature collects and sends user information to Microsoft as described in the documents below. WebView2 may receive updates and send diagnostic information to Microsoft.
+
+5. Warranty and liability
+
+The application is provided as is. To the extent permitted by law, the author disclaims warranties and liability for indirect damages and loss of data. Mandatory consumer rights remain unaffected. Back up important files before batch operations.
+
+Microsoft Privacy Statement
+https://aka.ms/privacy
+
+Microsoft Edge Privacy Whitepaper — SmartScreen
+https://learn.microsoft.com/en-us/microsoft-edge/privacy-whitepaper#smartscreen
+
+Microsoft Edge WebView2 Runtime terms, available from the download dialog
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/

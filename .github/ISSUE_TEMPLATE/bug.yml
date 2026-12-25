@@ -1,0 +1,30 @@
+name: Ошибка · Bug report
+description: Расскажите, как воспроизвести ошибку. Tell us how to reproduce the problem.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Уберите личные данные, пути и метаданные фотографий. Об уязвимостях сообщайте [лично](mailto:tempchar1@outlook.com).
+
+        Remove personal data, file paths and photo metadata. Report security issues [privately](mailto:tempchar1@outlook.com).
+  - type: input
+    id: version
+    attributes:
+      label: Версии PictureDock и Windows · PictureDock and Windows versions
+      placeholder: PictureDock 1.1.0 Portable, Windows 11 x64
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как повторить · Steps to reproduce
+      description: Укажите режим и формат файла. Include the workspace and file format.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Что ожидали и что произошло · Expected and actual results
+    validations:
+      required: true
