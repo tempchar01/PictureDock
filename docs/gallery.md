@@ -1,68 +1,76 @@
-# Галерея · Gallery
+# PictureDock 1.1.0 · Галерея
 
-[Русский](../README.md) · [English](../README.en.md) · [Авторы снимков / Photo credits](#credits)
+[На главную](../README.md) · [English](gallery.en.md) · [Авторы фотографий](#credits)
 
-## Просмотр · Viewer
+## Тёмная тема
 
-В тёмной теме можно листать серию в нижней ленте и сразу видеть параметры кадра.
+Нижняя лента показывает соседние кадры. Справа видны параметры снимка и распределение цветов.
 
-Browse the filmstrip in dark mode and check the settings for each shot.
+![Тёмная тема · PictureDock](screenshots/ru/viewer-dark.webp)
 
-![Viewer, dark theme. Lake Bordaglia, filmstrip and image information](screenshots/viewer.webp)
+## Светлая тема
 
-В светлой теме справа видна гистограмма. По ней удобно оценивать распределение света и цвета.
+На снимке каньона виден эффект стекла под панелями. Прозрачность можно отключить в настройках.
 
-In light mode, use the histogram on the right to check brightness and individual color channels.
+![Светлая тема · PictureDock](screenshots/ru/viewer-light.webp)
 
-![Просмотр в светлой теме. Водопад и гистограмма RGB](screenshots/light.webp)
+## Лупа и пипетка
 
-## Быстрая правка · Quick Edit
+Лупа с двукратным увеличением показывает детали судовой мачты. Щелчок закрепляет лупу. Для копирования цвета выберите пипетку на той же панели.
 
-Сравните снимок до и после коррекции яркости, контраста и насыщенности. Сохраните результат отдельным файлом.
-
-Compare the original with your brightness, contrast and saturation adjustments. Save the result as a copy.
-
-![Цветокоррекция и гистограмма перед сохранением копии](screenshots/quick-edit.webp)
-
-## Сравнение · Compare
-
-Увеличьте оба кадра одновременно, чтобы рассмотреть детали в одной и той же области.
-
-Zoom both images together to compare detail in the same area.
-
-![Two photographs of Icelandic waterfalls side by side](screenshots/compare.webp)
-
-## Пакетная обработка · Batch Processing
-
-Для четырёх файлов выбран JPEG с качеством 90. Перед запуском можно проверить результат на любом кадре.
-
-All four files will be exported as JPEG at quality 90. Preview any frame before starting the batch.
-
-![Four files queued for export with an image preview](screenshots/batch.webp)
-
-## Контактный лист · Contact Sheet
-
-Разместите серию на листе А4, добавьте подписи и сохраните страницу в PDF.
-
-Arrange photos on an A4 page, add captions and save the sheet as a PDF.
-
-![Четыре снимка с подписями на листе А4](screenshots/contact-sheet.webp)
+![Лупа и пипетка · PictureDock](screenshots/ru/tools.webp)
 
 ## RAW
 
-Сначала открывается встроенное превью, если оно есть. Затем PictureDock проявляет исходный снимок Sony ARW с глубиной 16 бит на канал.
+Sony ARW после проявки. В сведениях справа указана глубина результата — 16 бит на канал RGB. Клавиша Esc отменяет проявку.
 
-An embedded preview appears when available. PictureDock then develops the Sony ARW file at 16 bits per channel.
+![RAW · PictureDock](screenshots/ru/raw.webp)
 
-![A Sony ARW photograph decoded at 16 bits per channel](screenshots/raw.webp)
+## BigTIFF
 
-## Credits
+Тестовая мозаика 40 000 × 40 000 пикселей из повторяющихся фрагментов фотографии озера Бордалья. При 100% видны отдельные деревья и отражения. BigTIFF доступен только для просмотра.
 
-Снимки окна PictureDock 1.1.0 для Windows. Фотографии переименованы для галереи. Оригиналы в репозиторий не входят.
+![BigTIFF · PictureDock](screenshots/ru/bigtiff.webp)
 
-Captured in PictureDock 1.1.0 on Windows. The photos were given short display names. Original camera files are not included.
+## Сравнение
 
-| Имя / Name | Автор и источник / Credit and source | Права / Rights |
+Два водопада рядом. Синхронизация удерживает общий масштаб и положение при перемещении снимков.
+
+![Сравнение · PictureDock](screenshots/ru/compare.webp)
+
+## Быстрая правка
+
+Яркость, контраст и насыщенность изменены. Переключайтесь между «До» и «После», чтобы оценить светлые участки воды.
+
+![Быстрая правка · PictureDock](screenshots/ru/quick-edit.webp)
+
+<a name="export"></a>
+
+## Сохранение с ограничением размера
+
+Для JPEG выбраны качество 90 и лимит 2 МБ. Качество может снизиться, разрешение останется прежним. Настройки EXIF находятся в дополнительном разделе.
+
+![Сохранение с ограничением размера · PictureDock](screenshots/ru/export.webp)
+
+## Пакетная обработка
+
+В очереди пять снимков. Шаблон Travel_{index}_{name} добавляет порядковый номер к исходному имени, а лимит 3 МБ действует на каждый JPEG.
+
+![Пакетная обработка · PictureDock](screenshots/ru/batch.webp)
+
+## Контактный лист
+
+Четыре кадра на альбомной странице A4. Подписи сохраняют имена файлов, чтобы выбранные снимки было легко найти.
+
+![Контактный лист · PictureDock](screenshots/ru/contact-sheet.webp)
+
+<a name="credits"></a>
+
+## Авторы фотографий
+
+Окна PictureDock сняты в Windows. Файлы переименованы для галереи. Все фотографии доступны на условиях [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+| Снимок | Автор и источник | Условия |
 | --- | --- | --- |
 | Summit | Scosse · [Bordaglia 2023](https://commons.wikimedia.org/wiki/File:Bordaglia_2023.jpg) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Canyon | Syony · [View of Sigöldugljúfur](https://commons.wikimedia.org/wiki/File:View_of_Sig%C3%B6lduglj%C3%BAfur.jpg) | CC0 |
